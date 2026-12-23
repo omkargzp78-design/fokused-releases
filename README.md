@@ -8,9 +8,9 @@
 
 A calm, distraction-free study timer, task manager, stats dashboard, and silent accountability workspace — crafted natively for **Windows x64** and **Android** by **Om**.
 
-[![Latest Release](https://img.shields.io/badge/release-v1.0-white?style=for-the-badge)](../../releases/latest)
-[![Windows x64](https://img.shields.io/badge/Windows-Download%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.0-x64.exe)
-[![Android APK](https://img.shields.io/badge/Android-Download%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/latest/download/fokused-android-3.2.0.apk)
+[![Latest Release](https://img.shields.io/badge/release-v1.1%20%7C%201.2-white?style=for-the-badge)](../../releases/latest)
+[![Windows x64](https://img.shields.io/badge/Windows-Download%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.1-x64.exe)
+[![Android APK](https://img.shields.io/badge/Android-Download%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/latest/download/fokused-android-1.2.apk)
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-111116?style=for-the-badge)](PRIVACY.md)
 
 </div>
@@ -23,8 +23,8 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 | Platform | File | Version | Notes |
 |---|---|---|---|
-| **Windows (x64)** | [**`fokused-Setup-1.0-x64.exe`**](../../releases/latest/download/fokused-Setup-1.0-x64.exe) | `1.0` | `122.8 MB` · Windows 10/11 · Native C# WPF · Setup & uninstall wizard |
-| **Android** | [**`fokused-android-3.2.0.apk`**](../../releases/latest/download/fokused-android-3.2.0.apk) | `3.2.0` | `138.9 MB` · Android 8.0+ · Native Kotlin · Official signed release |
+| **Windows (x64)** | [**`fokused-Setup-1.1-x64.exe`**](../../releases/latest/download/fokused-Setup-1.1-x64.exe) | `1.1` | `122.9 MB` · Windows 10/11 · Native C# WPF · Auto-updater built-in |
+| **Android** | [**`fokused-android-1.2.apk`**](../../releases/latest/download/fokused-android-1.2.apk) | `1.2` | `138.9 MB` · Android 8.0+ · Native Kotlin · Official signed release + auto-updater |
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. You can verify the installer hash against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to every release.
 
@@ -96,7 +96,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## Features — Android (`3.2.0`, Native Kotlin)
+## Features — Android (`1.2`, Native Kotlin)
 - **Full Windows 1.0 Visual Parity** — Pure OLED & adaptive neutral smoked-glass surfaces, **12 theme palettes**, **Manrope** & **Plus Jakarta Sans**, **`Silk` & `Aurora`** transitions (plus Drift, Spring, Cascade, Iris), and **AMOLED at night**.
 - **20 Full-Quality Built-in Wallpapers** — **10 uncompressed looping MP4 live videos** (up to `1440p` & native `60 fps` *Signal Pulse*) + **10 photographic static scenes**, live **transparency slider**, **`Low / Balanced / Max`** quality, and **custom local `.mp4` / photo picker**.
 - **8 Selectable Focus Workspaces** — *Orbit Halo, Split Zen Studio, Flip Desk Clock, Horizon Minimal, Glass Sanctuary, Chronograph Dial, Ambient Split-Rail,* and *Solar Eclipse* — with a real **preview gallery in Settings**, **Concept 3 Unified Command Bar**, inline **Timer Settings** modal, and warm **Crystal Bell** completion chimes.
@@ -112,8 +112,8 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 - **Offline-first & ad-free:** Read our full **[Privacy Policy](PRIVACY.md)**.
 - **Verify Downloads (SHA-256):**
   ```powershell
-  Get-FileHash .\fokused-Setup-1.0-x64.exe -Algorithm SHA256
-  Get-FileHash .\fokused-android-3.2.0.apk -Algorithm SHA256
+  Get-FileHash .\fokused-Setup-1.1-x64.exe -Algorithm SHA256
+  Get-FileHash .\fokused-android-1.2.apk -Algorithm SHA256
   ```
   Compare both outputs with [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
