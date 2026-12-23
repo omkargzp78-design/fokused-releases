@@ -1,2 +1,2 @@
-967481dcfd1b3023bd052c9f33ca6eb66113679a62f297a2f61f03f5df5c9dd9  fokused-Setup-1.0-x64.exe
-2e03077fefd3a4af25da5380654768e0d31ee3b746f40729f73870556b66ab4d  fokused-android-3.2.0.apk
+1fb5f8c8d6225ae07c65f2c7eb4fc524feac99c80b2ea8b0e8cf1202ec02e2e1  fokused-Setup-1.1-x64.exe
+0dc06ee95b2ff7ea480474d3a3d3d21678ad07eac45ee512f2cc86a3a74e54ff  fokused-android-1.2.apk
