@@ -8,8 +8,8 @@
 
 A calm, distraction-free study timer, task manager, stats dashboard, and silent accountability workspace — crafted natively for **Windows x64** and **Android** by **Om**.
 
-[![Latest Release](https://img.shields.io/badge/release-Win%201.2%20%7C%20Android%201.3-white?style=for-the-badge)](../../releases/latest)
-[![Windows x64](https://img.shields.io/badge/Windows-Download%201.2%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.2-x64.exe)
+[![Latest Release](https://img.shields.io/badge/release-v1.3%20(Win%20%2B%20Android)-white?style=for-the-badge)](../../releases/latest)
+[![Windows x64](https://img.shields.io/badge/Windows-Download%201.3%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.3-x64.exe)
 [![Android APK](https://img.shields.io/badge/Android-Download%201.3%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/latest/download/fokused-android-1.3.apk)
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-111116?style=for-the-badge)](PRIVACY.md)
 
@@ -23,7 +23,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 | Platform | File | Version | Notes |
 |---|---|---|---|
-| **Windows (x64)** | [**`fokused-Setup-1.2-x64.exe`**](../../releases/latest/download/fokused-Setup-1.2-x64.exe) | `1.2` | `122.9 MB` · Windows 10/11 · Native C# WPF · 1v1 live bar fix · Built-in auto-updater |
+| **Windows (x64)** | [**`fokused-Setup-1.3-x64.exe`**](../../releases/latest/download/fokused-Setup-1.3-x64.exe) | `1.3` | `122.9 MB` · Windows 10/11 · Native C# WPF · Study Island OLED drawer · Discord 15s auto-scan · Signal Pulse default |
 | **Android** | [**`fokused-android-1.3.apk`**](../../releases/latest/download/fokused-android-1.3.apk) | `1.3` | `138.9 MB` · Android 8.0+ · Native Kotlin · New Aero Glass Circles · Signal Pulse default · 1v1 fix |
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. Verify both downloads against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to the release.
@@ -32,7 +32,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## Windows Screenshots (`v1.2`)
+## Windows Screenshots (`v1.3`)
 
 | 1. Home & Daily Goal | 2. 8 Focus Workspaces |
 |---|---|
@@ -62,7 +62,10 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## What's New in Windows `1.2` & Android `1.3`
+## What's New in Windows `1.3` & Android `1.3`
+- **Study Island Upgrade (Windows `1.3`):** Stays floating on top even when minimizing the main window (`-` button), hidden from Alt+Tab via `WS_EX_TOOLWINDOW`, and clicking the subject pill smoothly expands an OLED drawer to switch between up to 3 subjects right inside Study Island.
+- **Discord Rich Presence Rebuilt (Windows `1.3`):** Persistent desired state, automatic **15-second IPC scan & reconnect**, live status countdown, and a manual **`Scan now`** button in **Settings → Discord presence**.
+- **Signal Pulse Default Wallpaper (Both Platforms):** Fresh first-time installs on both Windows `1.3` and Android `1.3` now launch with the 60 fps **Signal Pulse** live video loop at balanced readability scrim.
 - **Live 1 vs 1 Battle Bars Fixed (Both Platforms):**
   - Windows now pushes active focus progress every 5s (strictly clamped to Firebase rules), polls live while viewing `1 vs 1`, redraws on every score update, and renders live `MM:SS` progress.
   - Android fixes elapsed score calculation, `Number` deserialization (`Int`/`Long`/`Double`), and progress bar bounds.
@@ -72,7 +75,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## Features — Windows (`v1.2`, Native C# WPF)
+## Features — Windows (`v1.3`, Native C# WPF)
 
 ### Focus & Timers
 - **8 Selectable Focus Workspaces** — *Orbit Halo, Split Zen Studio, Flip Desk Clock, Horizon Minimal, Glass Sanctuary, Chronograph Dial, Ambient Split-Rail,* and *Solar Eclipse* — previewable inside **Settings → Focus screen**.
@@ -112,7 +115,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 - **Offline-first & ad-free:** Read our full **[Privacy Policy](PRIVACY.md)**.
 - **Verify Downloads (SHA-256):**
   ```powershell
-  Get-FileHash .\fokused-Setup-1.2-x64.exe -Algorithm SHA256
+  Get-FileHash .\fokused-Setup-1.3-x64.exe -Algorithm SHA256
   Get-FileHash .\fokused-android-1.3.apk -Algorithm SHA256
   ```
   Compare both outputs with [`SHA256SUMS.txt`](SHA256SUMS.txt).
