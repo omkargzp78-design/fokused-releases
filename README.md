@@ -37,8 +37,17 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 | Home & Daily Goal | 8 Focus Workspaces |
 |---|---|
 | <img src="screenshots/windows-home.png" alt="fokused Home screen" width="100%" /> | <img src="screenshots/windows-focus-layouts.png" alt="8 Focus layouts" width="100%" /> |
+| **20 Built-in Wallpapers (10 Live + 10 Static)** | **Stats, Heatmap Calendar & Tasks** |
+| <img src="screenshots/windows-wallpapers.png" alt="20 Built-in Wallpapers" width="100%" /> | <img src="screenshots/windows-stats-calendar.png" alt="Stats, Heatmap Calendar & Tasks" width="100%" /> |
 | **Circles `BETA` · Study Together** | **Circles `BETA` · 1 vs 1 Focus Duels** |
 | <img src="screenshots/windows-circles-study-together.png" alt="Circles Study Together" width="100%" /> | <img src="screenshots/windows-circles-duel.png" alt="Circles 1v1 Duel" width="100%" /> |
+| **Study Rooms & Friend Profiles** | **Shareable 9:16 Victory Cards** |
+| <img src="screenshots/windows-circles-rooms-friends.png" alt="Study Rooms and Friend Profiles" width="100%" /> | <img src="screenshots/windows-victory-card.png" alt="Shareable 9:16 Victory Cards" width="100%" /> |
+
+<p align="center">
+  <strong>Discord Rich Presence &amp; Direct Feedback</strong><br />
+  <img src="screenshots/windows-discord-feedback.png" alt="Discord Rich Presence and Feedback" width="96%" />
+</p>
 
 *(Android screenshots will be added with the next APK release.)*
 
