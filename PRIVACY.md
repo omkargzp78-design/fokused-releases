@@ -25,6 +25,9 @@ If you **explicitly choose to sign in** to **Circles** (using Email or Google Si
 
 You can turn off live session sharing at any time inside **Circles → Study together**, remove or block friends, or sign out completely.
 
+## 2.5. Optional Discord Rich Presence (Windows)
+When Discord Desktop is running on your PC, **fokused** can share your active study status (app name, timer mode, running/paused state, live elapsed/remaining time, and optionally your active subject name) directly through Discord's local IPC pipe (`discord-ipc-*`). No data passes through any fokused server. You can turn off Discord Rich Presence or hide your subject name anytime in **Settings → Discord presence**.
+
 ## 3. Data Sharing & Advertising
 - **No ads.**
 - **No third-party tracking or analytics SDKs.**
@@ -32,9 +35,9 @@ You can turn off live session sharing at any time inside **Circles → Study tog
 
 ## 4. Data Deletion
 - **Local data:** Uninstall fokused and check *"Also delete local study data"* (or delete `%LOCALAPPDATA%\fokused-native` manually).
-- **Circles account data:** Contact the developer via the support contact listed on the Microsoft Store / GitHub Releases page to request deletion of your Circles account and associated records.
+- **Circles account data:** Email **om.zesty1@gmail.com** to request deletion of your Circles account and associated records.
 
-## 5. Contact
-For privacy or support questions regarding **fokused**, please reach out via the developer contact listed on the official Microsoft Store listing or open an issue on the public `fokused-releases` GitHub page.
+## 5. Contact & Feedback
+For privacy, support, feedback, or bug reports regarding **fokused**, email **om.zesty1@gmail.com** (or use **Settings → Feedback** inside the Windows app).
 
 © 2026 Om. All rights reserved.
