@@ -10,8 +10,8 @@ A calm, distraction-free study timer, task manager, stats dashboard, and silent 
 
 [![Latest Release](https://img.shields.io/badge/release-v1.0-white?style=for-the-badge)](../../releases/latest)
 [![Windows x64](https://img.shields.io/badge/Windows-Download%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.0-x64.exe)
-![Android](https://img.shields.io/badge/Android-3.2.0%20(Coming%20Soon)-111116?style=for-the-badge&logo=android)
-[![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-3ED68D?style=for-the-badge)](PRIVACY.md)
+[![Android APK](https://img.shields.io/badge/Android-Download%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/latest/download/fokused-android-3.2.0.apk)
+[![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-111116?style=for-the-badge)](PRIVACY.md)
 
 </div>
 
@@ -23,8 +23,8 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 | Platform | File | Version | Notes |
 |---|---|---|---|
-| **Windows (x64)** | [**`fokused-Setup-1.0-x64.exe`**](../../releases/latest/download/fokused-Setup-1.0-x64.exe) | `1.0` | Native C# WPF · Windows 10/11 · .NET Framework 4.8 (built-in) · Branded setup & uninstall wizard |
-| **Android** | *Next APK drop coming soon* | `3.2.0` | Native Kotlin · Minimum Android 8.0+ |
+| **Windows (x64)** | [**`fokused-Setup-1.0-x64.exe`**](../../releases/latest/download/fokused-Setup-1.0-x64.exe) | `1.0` | `122.8 MB` · Windows 10/11 · Native C# WPF · Setup & uninstall wizard |
+| **Android** | [**`fokused-android-3.2.0.apk`**](../../releases/latest/download/fokused-android-3.2.0.apk) | `3.2.0` | `138.9 MB` · Android 8.0+ · Native Kotlin · Official signed release |
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. You can verify the installer hash against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to every release.
 
@@ -49,7 +49,17 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
   <img src="screenshots/windows-discord-feedback.png" alt="Discord Rich Presence and Feedback" width="96%" />
 </p>
 
-*(Android screenshots will be added with the next APK release.)*
+## Android Screenshots (v3.2.0)
+
+<p align="center">
+  <strong>Focus Workspaces, 10 Live MP4 Wallpapers &amp; Silent Circles BETA</strong><br />
+  <img src="screenshots/android-focus-circles.png" alt="fokused Android Focus and Circles UI" width="100%" />
+</p>
+
+<p align="center">
+  <strong>8 Focus Previews, Priority Tasks, Theme Heatmap Calendar &amp; Settings</strong><br />
+  <img src="screenshots/android-gallery-calendar.png" alt="fokused Android Gallery, Tasks, Calendar and Settings" width="100%" />
+</p>
 
 ---
 
@@ -87,21 +97,25 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 ---
 
 ## Features — Android (`3.2.0`, Native Kotlin)
-- Pure OLED minimalism with **Manrope** & **Plus Jakarta Sans** typography and **animated silver planet** on Home.
-- **Stopwatch, Pomodoro & Countdown**, Break timer, **Clock gallery** (13 styles), **Theme gallery**, live & static wallpapers, and **36 offline ambient recordings**.
-- **Tasks** with priorities & deadlines, **Hobbies** with local photos & streaks, **Weekly/Monthly Stats**, **Calendar heatmap** with daily notes, and shareable study cards.
-- **Circles Social** — Email & Google Sign-In, `@username` handles, friend requests, direct & group chat with replies/reactions/read receipts, Study Together, and 1v1 focus challenges.
-- **Offline-first privacy** — Local study data, hobbies, and photos stay on your phone; optional manual JSON transfer lets you move data between devices.
+- **Full Windows 1.0 Visual Parity** — Pure OLED & adaptive neutral smoked-glass surfaces, **12 theme palettes**, **Manrope** & **Plus Jakarta Sans**, **`Silk` & `Aurora`** transitions (plus Drift, Spring, Cascade, Iris), and **AMOLED at night**.
+- **20 Full-Quality Built-in Wallpapers** — **10 uncompressed looping MP4 live videos** (up to `1440p` & native `60 fps` *Signal Pulse*) + **10 photographic static scenes**, live **transparency slider**, **`Low / Balanced / Max`** quality, and **custom local `.mp4` / photo picker**.
+- **8 Selectable Focus Workspaces** — *Orbit Halo, Split Zen Studio, Flip Desk Clock, Horizon Minimal, Glass Sanctuary, Chronograph Dial, Ambient Split-Rail,* and *Solar Eclipse* — with a real **preview gallery in Settings**, **Concept 3 Unified Command Bar**, inline **Timer Settings** modal, and warm **Crystal Bell** completion chimes.
+- **Lock In Mode & Widgets** — Distracting-app reminder (`LockInService`, cleanly accessible from Settings & Focus) plus **home screen timer widgets** and lock-screen controls.
+- **36 Offline Soundscapes + Custom Mixes** — Smooth fade-in/out audio mixer with presets (*Rainy library, Forest dusk, Warm cabin*) and saveable custom mixes.
+- **Tasks, Hobbies & Heatmap Calendar** — Priority quick-add, real Android **`DatePickerDialog`** deadlines, **Undo delete**, Hobbies with **streaks / Remove photo / Delete**, and **theme-aware square Calendar heatmap** with inline note snippets.
+- **Silent Circles `BETA` & Nearby** — *Study Together* live rings, *1 vs 1* focus duels with **`1080×1920` PNG Victory Card** sharing, *Live Study Rooms*, *Friends* with Block option, calendar sharing, and Bluetooth Nearby chat.
+- **In-app Feedback & Cross-Device Sync Ready** — Direct feedback to **om.zesty1@gmail.com**, crash diagnostics, and built-in Firebase Spark-efficient sync engine (`Android ↔ Windows`) ready alongside manual JSON transfer.
 
 ---
 
 ## Privacy & Verification
 - **Offline-first & ad-free:** Read our full **[Privacy Policy](PRIVACY.md)**.
-- **Verify Windows Installer SHA-256:**
+- **Verify Downloads (SHA-256):**
   ```powershell
   Get-FileHash .\fokused-Setup-1.0-x64.exe -Algorithm SHA256
+  Get-FileHash .\fokused-android-3.2.0.apk -Algorithm SHA256
   ```
-  Compare the output with [`SHA256SUMS.txt`](SHA256SUMS.txt).
+  Compare both outputs with [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ## Legal Notice
 © 2026 **Om** (Creator & Sole Owner of **fokused**). All rights reserved.
