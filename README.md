@@ -9,8 +9,8 @@
 A calm, distraction-free study timer, task manager, stats dashboard, and silent accountability workspace — crafted natively for **Windows x64** and **Android** by **Om**.
 
 [![Latest Release](https://img.shields.io/badge/release-v1.0-white?style=for-the-badge)](../../releases/latest)
-[![Windows x64](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-111116?style=for-the-badge&logo=windows)](../../releases/latest)
-[![Android](https://img.shields.io/badge/Android-3.2.0%20(Native%20Kotlin)-111116?style=for-the-badge&logo=android)](../../releases/latest)
+[![Windows x64](https://img.shields.io/badge/Windows-Download%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.0-x64.exe)
+![Android](https://img.shields.io/badge/Android-3.2.0%20(Coming%20Soon)-111116?style=for-the-badge&logo=android)
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-3ED68D?style=for-the-badge)](PRIVACY.md)
 
 </div>
@@ -23,7 +23,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 | Platform | File | Version | Notes |
 |---|---|---|---|
-| **Windows (x64)** | **`fokused-Setup-1.0-x64.exe`** | `1.0` | Native C# WPF · Windows 10/11 · .NET Framework 4.8 (built-in) · Branded setup & uninstall wizard |
+| **Windows (x64)** | [**`fokused-Setup-1.0-x64.exe`**](../../releases/latest/download/fokused-Setup-1.0-x64.exe) | `1.0` | Native C# WPF · Windows 10/11 · .NET Framework 4.8 (built-in) · Branded setup & uninstall wizard |
 | **Android** | *Next APK drop coming soon* | `3.2.0` | Native Kotlin · Minimum Android 8.0+ |
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. You can verify the installer hash against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to every release.
