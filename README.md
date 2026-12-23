@@ -8,8 +8,8 @@
 
 A calm, distraction-free study timer, task manager, stats dashboard, and silent accountability workspace — crafted natively for **Windows x64** and **Android** by **Om**.
 
-[![Latest Release](https://img.shields.io/badge/release-Win%201.3.2%20%7C%20Android%201.3-white?style=for-the-badge)](../../releases/latest)
-[![Windows x64](https://img.shields.io/badge/Windows-Download%201.3.2%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.3.2-x64.exe)
+[![Latest Release](https://img.shields.io/badge/release-Win%201.3.3%20%7C%20Android%201.3-white?style=for-the-badge)](../../releases/latest)
+[![Windows x64](https://img.shields.io/badge/Windows-Download%201.3.3%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.3.3-x64.exe)
 [![Android APK](https://img.shields.io/badge/Android-Download%201.3%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/latest/download/fokused-android-1.3.apk)
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-111116?style=for-the-badge)](PRIVACY.md)
 
@@ -23,7 +23,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 | Platform | File | Version | Notes |
 |---|---|---|---|
-| **Windows (x64)** | [**`fokused-Setup-1.3.2-x64.exe`**](../../releases/latest/download/fokused-Setup-1.3.2-x64.exe) | `1.3.2` | `122.9 MB` · Windows 10/11 · Native C# WPF · Universal live-wallpaper rendering fix · Fullscreen Alt+Tab fix |
+| **Windows (x64)** | [**`fokused-Setup-1.3.3-x64.exe`**](../../releases/latest/download/fokused-Setup-1.3.3-x64.exe) | `1.3.3` | `122.9 MB` · Windows 10/11 · Native C# WPF · Restored smooth GPU video · Single scrim & clean entrances |
 | **Android** | [**`fokused-android-1.3.apk`**](../../releases/latest/download/fokused-android-1.3.apk) | `1.3` | `138.9 MB` · Android 8.0+ · Native Kotlin · New Aero Glass Circles · Signal Pulse default · 1v1 fix |
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. Verify both downloads against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to the release.
@@ -32,7 +32,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## Windows Screenshots (`v1.3.2`)
+## Windows Screenshots (`v1.3.3`)
 
 | 1. Home & Daily Goal | 2. 8 Focus Workspaces |
 |---|---|
@@ -62,8 +62,8 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## What's New in Windows `1.3.2` & Android `1.3`
-- **Universal Live-Wallpaper Blackish-Box Fix (Windows `1.3.2`):** Switched WPF to deterministic **`RenderMode.SoftwareOnly`** compositing (benchmarked equal CPU ~20% vs ~19.7% on Pentium 4417U) to bypass Intel HD Graphics D3D9 partial dirty-rect corruption across *every* screen and *every* live wallpaper.
+## What's New in Windows `1.3.3` & Android `1.3`
+- **Smooth GPU Live Wallpapers & Single Scrim Layer (Windows `1.3.3`):** Restored hardware GPU rendering (eliminating `1.3.2` lag), removed redundant 60 Hz manual video invalidation and stacked full-screen alpha overlays, cleared the poster frame once video opens, and switched live-video page entrances to transform-only (zero offscreen `Opacity` boxes).
 - **Fullscreen `Alt+Tab` Fix (Windows `1.3.1`+):** Removed `Topmost = true` in fullscreen so `Alt+Tab` switches cleanly away from fokused.
 - **Study Island Upgrade (Windows `1.3`):** Stays floating on top even when minimizing the main window (`-` button), hidden from Alt+Tab via `WS_EX_TOOLWINDOW`, and clicking the subject pill smoothly expands an OLED drawer to switch between up to 3 subjects right inside Study Island.
 - **Discord Rich Presence Rebuilt (Windows `1.3`):** Persistent desired state, automatic **15-second IPC scan & reconnect**, live status countdown, and a manual **`Scan now`** button in **Settings → Discord presence**.
@@ -77,7 +77,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 
 ---
 
-## Features — Windows (`v1.3.2`, Native C# WPF)
+## Features — Windows (`v1.3.3`, Native C# WPF)
 
 ### Focus & Timers
 - **8 Selectable Focus Workspaces** — *Orbit Halo, Split Zen Studio, Flip Desk Clock, Horizon Minimal, Glass Sanctuary, Chronograph Dial, Ambient Split-Rail,* and *Solar Eclipse* — previewable inside **Settings → Focus screen**.
@@ -117,7 +117,7 @@ Visit **[Releases → Latest](../../releases/latest)** to download the official 
 - **Offline-first & ad-free:** Read our full **[Privacy Policy](PRIVACY.md)**.
 - **Verify Downloads (SHA-256):**
   ```powershell
-  Get-FileHash .\fokused-Setup-1.3.2-x64.exe -Algorithm SHA256
+  Get-FileHash .\fokused-Setup-1.3.3-x64.exe -Algorithm SHA256
   Get-FileHash .\fokused-android-1.3.apk -Algorithm SHA256
   ```
   Compare both outputs with [`SHA256SUMS.txt`](SHA256SUMS.txt).
