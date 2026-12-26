@@ -8,7 +8,7 @@
 
 A calm, distraction-free study timer, task manager, offline repeat-clustered PYQ bank, stats dashboard, and silent accountability workspace — crafted for **Windows x64**, **Android**, and **Web (PWA)** by **Om**.
 
-[![Launch Web App](https://img.shields.io/badge/Web%20App-Launch%20Fokused%20PWA%20v1.4.0-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omkargzp78-design.github.io/fokused-releases/)
+[![Launch Web App](https://img.shields.io/badge/Web%20App-Launch%20Fokused%20PWA%20v1.4.0-FF8A98?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omkargzp78-design.github.io/fokused-releases/)
 [![Latest Release](https://img.shields.io/badge/release-v1.4.0-white?style=for-the-badge)](../../releases/tag/v1.4.0)
 [![Windows x64](https://img.shields.io/badge/Windows-Download%201.4.0%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/tag/v1.4.0)
 [![Android APK](https://img.shields.io/badge/Android-Download%201.4.0%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/tag/v1.4.0)
@@ -30,25 +30,37 @@ A calm, distraction-free study timer, task manager, offline repeat-clustered PYQ
 
 ---
 
-## v1.4.0 — New Exams Tab & Web PWA Screenshots
+## v1.4.0 — 4-Sub-Tab Exams Module & Web PWA Screenshots
 
-| Exams Hub (Desktop Web PWA) | Subjects & Chapters |
+| Exams Hub (Desktop Dark-Glass) | Subjects & Chapters (CBSE Streams) |
 |---|---|
 | <img src="assets/screenshots/web-exams-hub.png" alt="Fokused Exams Hub" width="100%" /> | <img src="assets/screenshots/web-subjects-chapters.png" alt="Fokused Subjects and Chapters" width="100%" /> |
-| **Interactive MCQ Practice + Answer Key & Diagram** | **Mobile 6-Tab PWA Layout** |
-| <img src="assets/screenshots/web-mcq-practice.png" alt="Fokused Interactive MCQ Practice" width="100%" /> | <img src="assets/screenshots/web-mobile-exams.png" alt="Fokused Mobile Exams" width="60%" /> |
+| **Interactive MCQ Practice + Answer Key** | **Fullscreen Zoomable Diagram Lightbox** |
+| <img src="assets/screenshots/web-mcq-practice.png" alt="Fokused Interactive MCQ Practice" width="100%" /> | <img src="assets/screenshots/web-lightbox.png" alt="Fokused Zoomable Lightbox" width="100%" /> |
+| **CBSE Subjective + Official Marking Scheme** | **Active Recall Drills (5 Modes)** |
+| <img src="assets/screenshots/web-subjective.png" alt="Fokused Subjective Marking Scheme" width="100%" /> | <img src="assets/screenshots/web-drills.png" alt="Fokused Drills" width="100%" /> |
+| **Timed CBT Mock Tests & Question Palette** | **Bookmarks, Collections & Study Notes** |
+| <img src="assets/screenshots/web-mock-cbt.png" alt="Fokused Mock Tests CBT" width="100%" /> | <img src="assets/screenshots/web-bookmarks.png" alt="Fokused Bookmarks" width="100%" /> |
+
+<p align="center">
+  <strong>Mobile Responsive 6-Tab PWA</strong><br />
+  <img src="assets/screenshots/web-mobile-exams.png" alt="Fokused Mobile Exams" width="320" />
+</p>
 
 ---
 
 ## What's New in `v1.4.0` (Android, Windows & Web PWA)
-- **Full 3-Screen Exams Tab on ALL 3 Platforms (`Home`, `Tasks`, `Focus`, `Circles`, `Exams`, `Stats`):**
-  - **Exams Hub:** Offline PYQ Database status card, full-width **`Check Updates`** button (`omkargzp78-design/fokused-pyq-db`), **`Solve Next Best Question`** CTA banner, and Target Exam cards (**NEET UG, JEE Main, JEE Advanced, CBSE Class 12, CBSE Class 10**) with completion progress bars.
-  - **Subjects & Chapters:** Horizontal subject tabs, filter chips (`All PYQs`, `Incorrect`, `Bookmarked`, `High Weightage`), and `Solve [X Left]` chapter cards.
-  - **Interactive MCQ Practice + Zoomable Image Lightbox:** Live question timer, bookmark toggle, interactive A/B/C/D cards, `[A][B][C][D]` quick-jump selector row, togglable **`Show Answer Key & Explanation`** switch, `← Previous` / `Solve Next Best Question →`, and fullscreen dark-backdrop diagram lightbox (pinch-to-zoom / mouse wheel zoom, drag pan, double-tap/click zoom, `×` close).
+- **Full 4-Sub-Tab `Exams` Module (`Hub | Drills | Mock Tests | Bookmarks`) on ALL 3 Platforms (`Home`, `Tasks`, `Focus`, `Circles`, `Exams`, `Stats`):**
+  - **Hub:** Offline PYQ Database status card (`fokused-pyq-db` v2.0.0), **`Check Updates`** button, global search, **`Solve Next Best Question`** CTA banner, Target Exam cards (**NEET UG, JEE Main, JEE Advanced, CBSE Class 12, CBSE Class 10**) with live progress rings, and **CBSE Class 12 Stream Filter Pills** (`All | Science | Commerce | Humanities | Languages`).
+  - **Practice + Zoomable Lightbox:** Interactive MCQs (`A/B/C/D` cards + quick-jump + **`Show Answer Key & Explanation`**), **CBSE Subjective** 2/3/5-mark Official Marking Scheme toggle + `Got It` / `Needs Review`, live per-question timer, high-contrast readability surfaces, and fullscreen **Zoomable Image Lightbox**.
+  - **Drills:** *Mistake Repair*, *Speed Sprints*, *Slow-Solve Fixer*, *Custom Drill Builder*, and *Daily 5-Question Warmup* with Streak & Weakest Areas sidebar, live drill mode, and post-drill recap.
+  - **Mock Tests (CBT):** Full-length timed mock simulator with section tabs, countdown timer, color-coded Question Palette, negative marking (`+4 / −1`), and Post-Test Analysis synced to Mistake Repair.
+  - **Bookmarks:** Collections (plus `+ Create New Collection`), Quick Tags, and editable local **My Study Note** cards.
+- **Extended Windows Discord Rich Presence:** Reuses the existing Focus Timer RPC client via centralized `PresenceManager` (`Mock Test` → `Drill` → `PYQ Practice / Bookmarks` → `Focus Timer`), 15s intra-mode throttle, and **"Hide Exam Details (Privacy Mode)"** toggle in Settings.
+- **Unified Wallpaper-Adapted Dark-Glass UI:** Translucent obsidian glass cards, high-contrast Practice cards, Android Material You dynamic colors, and Web/Windows accent swatches.
 - **Offline SQLite Everywhere:** Built-in Android SQLite (`OPEN_READONLY`), built-in Windows 10/11 `winsqlite3.dll`, and Web **`sql.js` (SQLite WASM) + IndexedDB**.
-- **Material You & Theme/Accent Picker:** Android 12+ dynamic wallpaper colors (with dark-slate/cyan `#38BDF8` fallback on Android 11 and below), plus a clean **Theme / Accent Color Picker** in Web & Windows Settings.
-- **Google Calendar Removed:** Completely stripped across all platforms for a simpler, 100% offline-first experience.
-- **Timer Mode Lock:** Prevents accidentally switching Stopwatch/Pomodoro/Timer while a session is active.
+- **Google Calendar Removed** completely across all platforms.
+- **Timer Mode Lock** prevents accidentally switching Stopwatch/Pomodoro/Timer mid-session.
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. Verify both downloads against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to the release.
 
@@ -141,8 +153,8 @@ A calm, distraction-free study timer, task manager, offline repeat-clustered PYQ
 - **Offline-first & ad-free:** Read our full **[Privacy Policy](PRIVACY.md)**.
 - **Verify Downloads (SHA-256):**
   ```powershell
-  Get-FileHash .\fokused-Setup-1.3.3-x64.exe -Algorithm SHA256
-  Get-FileHash .\fokused-android-1.3.apk -Algorithm SHA256
+  Get-FileHash .\fokused-Setup-1.4.0-x64.exe -Algorithm SHA256
+  Get-FileHash .\fokused-android-1.4.0.apk -Algorithm SHA256
   ```
   Compare both outputs with [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
