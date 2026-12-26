@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fokused</title>
+  <script>
+    // GitHub Pages SPA routing fallback: redirect any deep tab route back to /fokused-releases/
+    (function () {
+      var l = window.location;
+      var base = '/fokused-releases/';
+      var rel = l.pathname.startsWith(base) ? l.pathname.slice(base.length) : l.pathname.replace(/^\//, '');
+      sessionStorage.setItem('fokused_redirect', rel + l.search + l.hash);
+      l.replace(base);
+    })();
+  </script>
+</head>
+<body style="background:#0B0F17;color:#F8FAFC;font-family:system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0">
+  Loading Fokused…
+</body>
+</html>
