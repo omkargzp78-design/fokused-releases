@@ -6,25 +6,49 @@
 
 **Silence the noise. Own your focus.**
 
-A calm, distraction-free study timer, task manager, stats dashboard, and silent accountability workspace — crafted natively for **Windows x64** and **Android** by **Om**.
+A calm, distraction-free study timer, task manager, offline repeat-clustered PYQ bank, stats dashboard, and silent accountability workspace — crafted for **Windows x64**, **Android**, and **Web (PWA)** by **Om**.
 
-[![Latest Release](https://img.shields.io/badge/release-Win%201.3.3%20%7C%20Android%201.3-white?style=for-the-badge)](../../releases/latest)
-[![Windows x64](https://img.shields.io/badge/Windows-Download%201.3.3%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/latest/download/fokused-Setup-1.3.3-x64.exe)
-[![Android APK](https://img.shields.io/badge/Android-Download%201.3%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/latest/download/fokused-android-1.3.apk)
+[![Launch Web App](https://img.shields.io/badge/Web%20App-Launch%20Fokused%20PWA%20v1.4.0-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omkargzp78-design.github.io/fokused-releases/)
+[![Latest Release](https://img.shields.io/badge/release-v1.4.0-white?style=for-the-badge)](../../releases/tag/v1.4.0)
+[![Windows x64](https://img.shields.io/badge/Windows-Download%201.4.0%20.exe-111116?style=for-the-badge&logo=windows)](../../releases/tag/v1.4.0)
+[![Android APK](https://img.shields.io/badge/Android-Download%201.4.0%20.apk-3ED68D?style=for-the-badge&logo=android)](../../releases/tag/v1.4.0)
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Offline--First-111116?style=for-the-badge)](PRIVACY.md)
 
 </div>
 
 ---
 
-## Downloads
+## Downloads & Web App
 
-Visit **[Releases → Latest](../../releases/latest)** to download the official compiled builds:
-
-| Platform | File | Version | Notes |
+| Platform | File / Link | Version | Notes |
 |---|---|---|---|
-| **Windows (x64)** | [**`fokused-Setup-1.3.3-x64.exe`**](../../releases/latest/download/fokused-Setup-1.3.3-x64.exe) | `1.3.3` | `122.9 MB` · Windows 10/11 · Native C# WPF · Restored smooth GPU video · Single scrim & clean entrances |
-| **Android** | [**`fokused-android-1.3.apk`**](../../releases/latest/download/fokused-android-1.3.apk) | `1.3` | `138.9 MB` · Android 8.0+ · Native Kotlin · New Aero Glass Circles · Signal Pulse default · 1v1 fix |
+| **Web App (PWA)** | [**Launch Fokused Web App →**](https://omkargzp78-design.github.io/fokused-releases/) | `1.4.0` | Works in any browser · Installable PWA · `sql.js` WASM + IndexedDB offline PYQs |
+| **Windows (x64)** | [**`fokused-Setup-1.4.0-x64.exe`**](../../releases/tag/v1.4.0) | `1.4.0` | `122.9 MB` · Windows 10/11 · Native C# WPF · Offline `winsqlite3` Exams tab + Zoomable Lightbox |
+| **Android** | [**`fokused-android-1.4.0.apk`**](../../releases/tag/v1.4.0) | `1.4.0` | Android 8.0+ · Native Kotlin · Material You dynamic colors · 3-screen Exams + Zoomable Lightbox |
+
+> **Previous Releases:** All `v1.3.x` builds remain intact under **[Releases](../../releases)**.
+
+---
+
+## v1.4.0 — New Exams Tab & Web PWA Screenshots
+
+| Exams Hub (Desktop Web PWA) | Subjects & Chapters |
+|---|---|
+| <img src="assets/screenshots/web-exams-hub.png" alt="Fokused Exams Hub" width="100%" /> | <img src="assets/screenshots/web-subjects-chapters.png" alt="Fokused Subjects and Chapters" width="100%" /> |
+| **Interactive MCQ Practice + Answer Key & Diagram** | **Mobile 6-Tab PWA Layout** |
+| <img src="assets/screenshots/web-mcq-practice.png" alt="Fokused Interactive MCQ Practice" width="100%" /> | <img src="assets/screenshots/web-mobile-exams.png" alt="Fokused Mobile Exams" width="60%" /> |
+
+---
+
+## What's New in `v1.4.0` (Android, Windows & Web PWA)
+- **Full 3-Screen Exams Tab on ALL 3 Platforms (`Home`, `Tasks`, `Focus`, `Circles`, `Exams`, `Stats`):**
+  - **Exams Hub:** Offline PYQ Database status card, full-width **`Check Updates`** button (`omkargzp78-design/fokused-pyq-db`), **`Solve Next Best Question`** CTA banner, and Target Exam cards (**NEET UG, JEE Main, JEE Advanced, CBSE Class 12, CBSE Class 10**) with completion progress bars.
+  - **Subjects & Chapters:** Horizontal subject tabs, filter chips (`All PYQs`, `Incorrect`, `Bookmarked`, `High Weightage`), and `Solve [X Left]` chapter cards.
+  - **Interactive MCQ Practice + Zoomable Image Lightbox:** Live question timer, bookmark toggle, interactive A/B/C/D cards, `[A][B][C][D]` quick-jump selector row, togglable **`Show Answer Key & Explanation`** switch, `← Previous` / `Solve Next Best Question →`, and fullscreen dark-backdrop diagram lightbox (pinch-to-zoom / mouse wheel zoom, drag pan, double-tap/click zoom, `×` close).
+- **Offline SQLite Everywhere:** Built-in Android SQLite (`OPEN_READONLY`), built-in Windows 10/11 `winsqlite3.dll`, and Web **`sql.js` (SQLite WASM) + IndexedDB**.
+- **Material You & Theme/Accent Picker:** Android 12+ dynamic wallpaper colors (with dark-slate/cyan `#38BDF8` fallback on Android 11 and below), plus a clean **Theme / Accent Color Picker** in Web & Windows Settings.
+- **Google Calendar Removed:** Completely stripped across all platforms for a simpler, 100% offline-first experience.
+- **Timer Mode Lock:** Prevents accidentally switching Stopwatch/Pomodoro/Timer while a session is active.
 
 > **Windows SmartScreen note:** Because the direct GitHub download isn't paid code-signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** to install safely. Verify both downloads against [`SHA256SUMS.txt`](SHA256SUMS.txt) attached to the release.
 
